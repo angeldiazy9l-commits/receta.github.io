@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mis Recetas</title>
+  <link rel="stylesheet" href="recetas.css">
+</head>
+<body>
+
+<div class="rec">  <h2>Guardar receta</h2>
+
+  <input type="text" id="titulo" placeholder="Título">
+  <br><br>
+  <textarea id="ingredientes" placeholder="Ingredientes"></textarea>
+  <br><br>
+  <textarea id="preparacion" placeholder="Preparación"></textarea>
+  <br><br>
+  <button onclick="guardarReceta()">Guardar</button>
+
+  <h2>Recetas guardadas</h2>
+  <div id="lista"></div>
+
+  <script src="js/app.js"></script>
+</div>
+
+</body>
+</html>
